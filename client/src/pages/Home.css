@@ -1,0 +1,96 @@
+.home {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home__header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(247, 246, 243, 0.92);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1.5px solid var(--color-border);
+}
+
+.home__header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 56px;
+}
+
+.home__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.home__brand-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.home__brand-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--color-text);
+  letter-spacing: -0.01em;
+}
+
+.home__new-btn {
+  height: 36px;
+  padding: 0 14px;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.home__new-btn:hover {
+  background: #2e2d2a;
+}
+
+.home__main {
+  flex: 1;
+  padding: 24px 0 48px;
+}
+
+.home__form-section {
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-card);
+}
+
+.home__section-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+
+.home__list-section {
+  /* intentionally no card wrapping */
+}
+
+.home__list-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.home__list-header .home__section-title {
+  margin-bottom: 0;
+}
+
+.home__game-count {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}

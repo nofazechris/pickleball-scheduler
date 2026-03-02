@@ -1,0 +1,53 @@
+.game-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.game-form__row {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.game-form__row--split {
+  flex-direction: row;
+  gap: 12px;
+}
+
+.game-form__row--split .game-form__field {
+  flex: 1;
+}
+
+.game-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.game-form__field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  letter-spacing: 0.01em;
+}
+
+.game-form__error {
+  font-size: 13px;
+  color: var(--color-danger);
+  margin-top: -4px;
+}
+
+.game-form__submit {
+  height: 46px;
+  background: var(--color-text);
+  color: var(--color-bg);
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: 2px;
+  letter-spacing: 0.01em;
+}
+
+.game-form__submit:hover:not(:disabled) {
+  background: #2e2d2a;
+}
